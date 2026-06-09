@@ -12,4 +12,4 @@ Sorularınız için: mustafanetplay@gmail.com
 
 Son güncelleme: 9 Haziran 2026
 
-5. "Commit new file" → Kaydet
+
